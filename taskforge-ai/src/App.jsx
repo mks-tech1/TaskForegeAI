@@ -6,9 +6,8 @@ import heroImg from './assets/hero.png'
 import './App.css'
 
 // Initialize the Gemini client 
-// Replace the string with your actual key from Google AI Studio
+// Vite requires environment variables to start with "VITE_"
 const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
-
 function App() {
   const [note, setNote] = useState("")
   const [task, setTask] = useState(null)
